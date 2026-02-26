@@ -1,0 +1,225 @@
+{
+  "heading": "G6_Subject and Predicate-II_(MCQs)",
+  "topics": [
+    {
+      "heading": "Subject and Predicate-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Identify the complete subject in the sentence:<br>The tired travellers at the bus stop waited patiently."],
+    "options": [
+      { "text": "waited patiently" },
+      { "text": "The tired travellers at the bus stop" },
+      { "text": "at the bus stop" },
+      { "text": "patiently" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Identify the complete predicate in the sentence:<br>The little puppy followed its owner across the street."],
+    "options": [
+      { "text": "The little puppy" },
+      { "text": "followed its owner across" },
+      { "text": "its owner across the street" },
+      { "text": "followed its owner across the street" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which sentence contains a compound subject?"],
+    "options": [
+      { "text": "The girl laughed loudly." },
+      { "text": "The teacher marked the books." },
+      { "text": "The boy and his cousin fixed the bicycle." },
+      { "text": "The baby slept quietly." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence has a compound predicate?"],
+    "options": [
+      { "text": "The owl hooted at night." },
+      { "text": "The dancer spun gracefully." },
+      { "text": "The chef chopped vegetables and cooked soup." },
+      { "text": "The river flows gently." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Identify the type of subject and predicate in the sentence:<br>The clouds drifted slowly across the sky."],
+    "options": [
+      { "text": "compound subject and compound predicate" },
+      { "text": "compound subject and complete predicate" },
+      { "text": "complete subject and complete predicate" },
+      { "text": "complete subject and compound predicate" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Identify the type of subject and predicate in the sentence:<br>The brother and the sister painted the fence and cleaned the yard."],
+    "options": [
+      { "text": "compound subject and compound predicate" },
+      { "text": "compound subject and complete predicate" },
+      { "text": "complete subject and compound predicate" },
+      { "text": "complete subject and complete predicate" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["In the sentence \"The shiny red car sped down the road,\" the complete subject is \"shiny red car.\""],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["The sentence \"My friends laughed and shouted loudly\" has a compound predicate."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Fill in the blank to complete the compound subject:<br>The doctor and the ______ examined the patient."],
+    "options": [
+      { "text": "carefully" },
+      { "text": "nurse" },
+      { "text": "quickly" },
+      { "text": "patient" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Identify the compound predicate in the sentence:<br>The mechanic checked the engine and tightened the bolts."],
+    "options": [
+      { "text": "The mechanic" },
+      { "text": "checked the engine" },
+      { "text": "tightened the bolts" },
+      { "text": "checked the engine and tightened the bolts" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Identify the complete subject in the sentence:<br>The tall buildings near the river reflected the sunset."],
+    "options": [
+      { "text": "reflected the sunset" },
+      { "text": "The tall buildings near the river" },
+      { "text": "near the river" },
+      { "text": "the sunset" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Identify the complete predicate in the sentence:<br>My grandmother in the village tells wonderful stories at night."],
+    "options": [
+      { "text": "My grandmother in the village" },
+      { "text": "tells" },
+      { "text": "wonderful stories" },
+      { "text": "tells wonderful stories at night" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which sentence contains a complete subject and a compound predicate?"],
+    "options": [
+      { "text": "The cat and the dog slept." },
+      { "text": "The bird sang sweetly." },
+      { "text": "The child packed his bag and left early." },
+      { "text": "The sun rises from the east." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which sentence contains only a complete subject and a complete predicate?"],
+    "options": [
+      { "text": "The twins ran and shouted." },
+      { "text": "The teacher and the principal met." },
+      { "text": "The moon glowed softly over the lake." },
+      { "text": "The boys and girls laughed loudly." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["In the sentence \"The baker baked bread and sold cakes,\" the predicate is compound."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Fill in the blank to form a compound predicate:<br>The child brushed his teeth and ______ his face."],
+    "options": [
+      { "text": "his teeth" },
+      { "text": "washed" },
+      { "text": "quickly" },
+      { "text": "in the sink" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Identify the type of subject and predicate in the sentence:<br>The players and the coach planned the match."],
+    "options": [
+      { "text": "compound subject and complete predicate" },
+      { "text": "complete subject and compound predicate" },
+      { "text": "compound subject and compound predicate" },
+      { "text": "complete subject and complete predicate" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["What does the word tarnished mean in this sentence?<br>The once-gold trophy looked tarnished after years of being left in the damp cupboard."],
+    "options": [
+      { "text": "carefully polished" },
+      { "text": "damaged in appearance" },
+      { "text": "freshly painted" },
+      { "text": "brightly decorated" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which sentence best shows the meaning of austere?"],
+    "options": [
+      { "text": "The clown told jokes all day." },
+      { "text": "The teacher laughed loudly with the class." },
+      { "text": "The judge’s austere expression made everyone nervous." },
+      { "text": "The puppy wagged its tail happily." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Choose the correct meaning of squandered."],
+    "options": [
+      { "text": "wasted carelessly" },
+      { "text": "shared happily" },
+      { "text": "saved carefully" },
+      { "text": "earned quickly" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
